@@ -1,36 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reader-Response Theory in a Digital Age - Maggie Schneider - CSCI 3150</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-
-<link rel="stylesheet" href="css/assignment2.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reader-Response Theory in a Digital Age | Maggie Schneider - CSCI 3150</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lab.css">
 </head>
 <body>
 
-<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<header>
+<header class="site-header">
+    <p class="course">CSCI 3150 &ndash; Fall 2026</p>
     <h1>Reader-Response Theory in a Digital Age</h1>
+    <p class="tagline">Maggie Schneider</p>
 </header>
 
-<nav aria-label="Site">
-    <h2 class="sr-only">Site navigation</h2>
+<nav class="project-nav" aria-labelledby="portal-nav-heading">
+    <h2 id="portal-nav-heading">Class portal</h2>
     <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="assignment1.html">Assignment One</a></li>
-        <li><a href="assignment2.html">Assignment Two</a></li>
-        <li><a href="assignment3.html">Assignment Three</a></li>
+        <li><a href="assignment1.html">Lab #2</a></li>
+        <li><a href="assignment2.html" aria-current="page">Lab #3</a></li>
+        <li><a href="assignment3.html">Lab #4</a></li>
     </ul>
 </nav>
 
-<main id="main-content">
+<main id="main">
     <article>
         <h2 class="sr-only">Article</h2>
 
@@ -46,50 +47,53 @@
                 <p>Recent studies indicate that hyperreading not only requires different reading strategies than close reading but also may be involved with changes in brain architecture that makes close reading more difficult to achieve.</p>
                 <cite>N. Katherine Hayles, &ldquo;How We Read: Close, Hyper, Machine,&rdquo; 2010</cite>
             </blockquote>
-            <p>If reading itself changes online, a theory built around how readers respond to print may need to change too. h</p>
+            <p>If reading itself changes online, a theory built around how readers respond to print may need to change too.</p>
         </section>
 
         <section id="theorists">
             <h2><span class="material-icons" aria-hidden="true" translate="no">table_chart</span>Theorists at a Glance</h2>
-            <table>
-                <caption>Reader-response concepts and digital poetry</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Theorist</th>
-                        <th scope="col">Key concept</th>
-                        <th scope="col">Digital poetry question</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Wolfgang Iser</th>
-                        <td>Text and reader interaction</td>
-                        <td>What happens when a text <em>can</em> adapt to the reader?</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Stanley Fish</th>
-                        <td>Interpretive communities</td>
-                        <td>Do online communities read texts differently than offline ones?</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">N. Katherine Hayles</th>
-                        <td>Hyperreading vs. close reading</td>
-                        <td>Can a theory built for close reading explain hyperread poems?</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Reader-response concepts and digital poetry table">
+                <table>
+                    <caption>Reader-response concepts and digital poetry</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Theorist</th>
+                            <th scope="col">Key concept</th>
+                            <th scope="col">Digital poetry question</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Wolfgang Iser</th>
+                            <td>Text and reader interaction</td>
+                            <td>What happens when a text <em>can</em> adapt to the reader?</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Stanley Fish</th>
+                            <td>Interpretive communities</td>
+                            <td>Do online communities read texts differently than offline ones?</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">N. Katherine Hayles</th>
+                            <td>Hyperreading vs. close reading</td>
+                            <td>Can a theory built for close reading explain hyperread poems?</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
         <section id="feedback-form">
             <h2><span class="material-icons" aria-hidden="true" translate="no">chat</span>Leave Feedback</h2>
             <form action="#" method="post">
+                <p>All fields are required.</p>
                 <p class="field">
                     <label for="name">Name</label>
-                    <input type="text" id="name" name="name" required>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
                 </p>
                 <p class="field">
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
                 </p>
                 <p class="field">
                     <label for="comment">Your thoughts</label>
@@ -110,8 +114,8 @@
     </article>
 </main>
 
-<footer>
-    <p>Maggie Schneider, CSCI 3150</p>
+<footer class="site-footer">
+    <p>Maggie Schneider &middot; CSCI 3150 &middot; Fall 2026</p>
 </footer>
 
 </body>

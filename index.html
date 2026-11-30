@@ -3,134 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maggie Schneider - CSCI 3150</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #fff8e1;
-            color: #333;
-            margin: 0;
-            padding: 0;
-        }
-
-        .sr-only {
-            border: 0;
-            clip: rect(0, 0, 0, 0);
-            height: 1px;
-            margin: -1px;
-            overflow: hidden;
-            padding: 0;
-            position: absolute;
-            white-space: nowrap;
-            width: 1px;
-        }
-
-        header h1 {
-            text-align: center;
-            color: #91089d;
-        }
-
-        nav {
-            background-color: #b0125f; 
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav ul {
-            list-style: none;
-            margin: 0;
-            padding: 0;
-        }
-
-        nav li {
-            display: inline-block;
-            margin: 0 15px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: underline;
-            font-weight: bold;
-        }
-
-        nav a:focus,
-        nav a:hover {
-            outline: 3px solid #ffe082;
-            outline-offset: 3px;
-        }
-
-        main {
-            max-width: 700px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        h2 {
-            color: #8a5a00; 
-        }
-        nav h2 {
-            color: #fff;
-        }
-
-        figure {
-            margin: 20px auto;
-            text-align: center;
-        }
-
-        figure img {
-            width: 200px;
-            max-width: 100%;
-            height: auto;
-            border: 5px solid #ffb300;
-            border-radius: 10px;
-        }
-
-        figcaption {
-            font-size: 0.9em;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+    <title>Maggie Schneider | CSCI 3150 Class Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header>
-    <h1>Portfolio- CSCI 3150</h1>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+    <p class="course">CSCI 3150 &ndash; Fall 2026</p>
+    <h1>Maggie Schneider</h1>
+    <p class="tagline">Class portal: my accessible web projects</p>
 </header>
 
-<nav>
-    <h2 class="sr-only">Site navigation</h2>
+<nav class="project-nav" aria-labelledby="nav-heading">
+    <h2 id="nav-heading">Coding projects</h2>
     <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="assignment1.html">Assignment One</a></li>
-        <li><a href="assignment2.html">Assignment Two</a></li>
-        <li><a href="assignment3.html">Assignment Three</a></li>
+        <li><a href="assignment1.html">Lab #2 &ndash; Coding &amp; Posting a Web Page: The Basics</a></li>
+        <li><a href="assignment2.html">Lab #3 &ndash; Tables, Forms, Tabbed Browsing, and Screen Reading</a></li>
+        <li><a href="assignment3.html">Lab #4 &ndash; Accessible CSS Layout</a></li>
+        <li><a href="https://maggieaschneider.github.io/universal-design-final/">Final Project &ndash; Universal Design Website</a></li>
     </ul>
 </nav>
 
+<main id="main">
+    <section class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About me</h2>
 
+        <div class="about-grid">
+            <figure>
+                <img src="mepic.jpg" width="400" height="400"
+                     alt="Maggie holding a bucket of popcorn and looking confused at a Minions-themed icee">
+                <figcaption>Me at the new Minions movie this summer.</figcaption>
+            </figure>
 
-<main>
-    <section>
-        <h2>About Me</h2>
+            <div class="about-text">
+                <p>Hi, I'm Maggie! I'm a student at CU Boulder, and this page is the home for all of my projects from CSCI 3150. This semester I learned that building a website is about making sure everyone can use it. Writing semantic HTML, adding alt text, and checking color contrast changed how I think about every page I see online.</p>
 
-        <figure>
-            <img src="mepic.jpg" alt="Maggie holding a bucket of popcorn and looking confused at a Minions-themed icee">
-            <figcaption>Me at the new minions movie this summer.</figcaption>
-        </figure>
-
-        <p>Hi, I'm Maggie! This is me over the summer at the new minions movie. I
-        love reading and I just started R.F. Kuang's new book and I'm so excited. I also love
-        Broadway and am listening to that as I write this (currently listening to "Maybe This
-        Time" from Cabaret). My favorite pokemon is klinklang. idk what else to say.</p>
+                <p>Outside of class, I love reading, and I just started R.F. Kuang's newest book, which I'm very excited about. I also love Broadway, and I'm listening to it while I write this (right now it's &ldquo;Maybe This Time&rdquo; from <i>Cabaret</i>). My favorite Pok&eacute;mon is Klinklang, and I will defend that choice to anyone. Take a look at the projects above to see what I built this semester.</p>
+            </div>
+        </div>
     </section>
 </main>
 
-<footer>
-    <p>Maggie Schneider, CSCI 3150</p>
+<footer class="site-footer">
+    <p>Maggie Schneider &middot; CSCI 3150 &middot; Fall 2026</p>
 </footer>
 
 </body>
